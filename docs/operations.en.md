@@ -4,7 +4,7 @@
 
 ## Installation
 
-Requires Node.js 24+ and a compatible Pi SDK (stable 0.99.2–1.5.0; SDK initialization, extensions and direct history reads checked on 1.5.0 and 1.4.0, with package installation and start/stop also checked on 1.5.0, all without model calls; not every supported version was individually exercised). Besides the [published package](../README.en.md#quick-start), you can register a source checkout as a local Pi package:
+Requires Node.js 24+ and a compatible Pi SDK (stable 0.99.2–1.11.0; SDK initialization, extensions and direct history reads checked on every published release from 1.5.0 to 1.11.0 and on 1.4.0, with package installation and start/stop also checked on 1.11.0 and 1.5.0, all without model calls; not every supported version was individually exercised). Besides the [published package](../README.en.md#quick-start), you can register a source checkout as a local Pi package:
 
 ```powershell
 npm install
